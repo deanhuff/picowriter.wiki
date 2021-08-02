@@ -13,4 +13,5 @@
     - wifi module AirLift FeatherWing ESP32 looks promising
     - need to source bluetooth HID receiver for bluetooth keyboards
     - battery module, also, how to handle charging??
+  - Waveshare 2.9" display arrived, demo code is downloaded and running on the pico.
 
