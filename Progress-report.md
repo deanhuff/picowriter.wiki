@@ -1,0 +1,5 @@
+- 21-08-01 - The pico development environment is alive.
+  - USB Host for USB input sample is working
+  - Serial UART for STDIN/STDOUT is working
+  - VBUS power is working (powers USB interface)
+  - SWD debug ports are working
