@@ -14,4 +14,7 @@
     - need to source bluetooth HID receiver for bluetooth keyboards
     - battery module, also, how to handle charging??
   - Waveshare 2.9" display arrived, demo code is downloaded and running on the pico.
-
+- 21-08-03 
+  - Found project [lurk101/pico-littlefs](https://github.com/lurk101/pico-littlefs) project.  Downloaded repository and ran the examples.  It seemed to format some space on the pico and create and delete files.
+  - RTC Modules arrived.  need to wire one into the board and it setup.
+  - also received a USB voltage current meter. It will be interesting to see how much draw the pico has.
