@@ -20,3 +20,4 @@
   - also received a USB voltage current meter. It will be interesting to see how much draw the pico has.
 - 21-08-06
   - First code has hit the repository.  As of right now, you can plug in a USB keyboard and hit keys...each key press makes the pico blink on and off...what fun!
+  - Also bought a 4x pico GPIO expander.  I think this will be the easiest way for folks to assemble a picowriter
