@@ -18,3 +18,5 @@
   - Found [lurk101/pico-littlefs](https://github.com/lurk101/pico-littlefs) project.  Downloaded repository and ran the examples.  It seemed to format some space on the pico and create and delete files.
   - RTC Modules arrived.  need to wire one into the board and it setup.
   - also received a USB voltage current meter. It will be interesting to see how much draw the pico has.
+- 21-08-06
+  - First code has hit the repository.  As of right now, you can plug in a USB keyboard and hit keys...each key press makes the pico blink on and off...what fun!
