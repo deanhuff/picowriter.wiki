@@ -22,3 +22,6 @@
   - First code has hit the repository.  As of right now, you can plug in a USB keyboard and hit keys...each key press makes the pico blink on and off...what fun!
   - Also bought a 4x pico GPIO expander.  I think this will be the easiest way for folks to assemble a picowriter
   - Added the EINK code to the repository.
+- 21-08-07
+  - The GPIO expander is up and running.  
+  - Now initializing the E-INK board and writing to it on startup....next up log keys and make them display on screen.
