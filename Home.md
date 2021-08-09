@@ -2,7 +2,7 @@ Welcome to the picowriter wiki!
 
 ## Picowriter V0.01
 ![PicoWriter - V0.01](https://github.com/deanhuff/picowriter/raw/main/assets/IMG_9721.jpg)<br/>
-[Hello World...](https://youtu.be/Rh6ejmuWcdg)
+See it in action on [YouTube...](https://youtu.be/Rh6ejmuWcdg)
 Rome wasn't built in a day!  This is no where near the final design ;)
 
 ## Additional Reading
