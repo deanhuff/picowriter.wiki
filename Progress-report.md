@@ -25,3 +25,8 @@
 - 21-08-07
   - The GPIO expander is up and running.  
   - Now initializing the E-INK board and writing to it on startup....next up log keys and make them display on screen.
+- 21-08-12
+  - I got key logging, cursor and backspace working
+- 21-08-20
+  - Battery module showed up, will test soon
+  - working on a proper text editor.  first learning kilo editor by working through tutorial.  Next will port the editor to work on eink.
