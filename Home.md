@@ -2,7 +2,8 @@ Welcome to the picowriter wiki!
 
 ## Picowriter V0.01
 
-Current Hardware List:
+NOTE: THIS IS NOT A FINAL PRODUCT, DO NOT PURCHASE COMPONENTS UNLESS YOU WANT TO HELP WITH DEVELOPMENT.
+Current Hardware List: 
   - [Pico With headers](https://www.amazon.com/Raspberry-Pre-Soldered-Microcontroller-Development-Dual-Core/dp/B08X7HN2VG/ref=sr_1_3?dchild=1&keywords=pi+pico+with+headers&qid=1629513222&sr=8-3)
   - [Pico Quad Expander](https://www.amazon.com/Quad-Expander-Raspberry-Pico-Microcontroller/dp/B08ZKNLSPP/ref=sr_1_5?dchild=1&keywords=waveshare+pico+expander&qid=1629513124&sr=8-5)
   - [Pico Battery UPS](https://www.amazon.com/waveshare-Raspberry-Uninterruptible-Recharging-Monitoring/dp/B091FWM56D/ref=sr_1_3?dchild=1&keywords=waveshare+pi+pico+ups&qid=1629513279&sr=8-3)
