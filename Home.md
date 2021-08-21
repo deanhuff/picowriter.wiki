@@ -4,7 +4,7 @@ Welcome to the picowriter wiki!
 
 NOTE: THIS IS NOT A FINAL PRODUCT, DO NOT PURCHASE COMPONENTS UNLESS YOU WANT TO HELP WITH DEVELOPMENT.
 
-You can probably get these components elsewhere cheaper.  Also, I specifically chose components with pico headers so they just snap in, this is no the cheapest way to do this, but it is the easiest.
+You can probably get these components elsewhere cheaper.  Also, I specifically chose components with pico headers so they just snap in, this is not the cheapest way to do this, but it is the easiest.
 
 Current Hardware List (est. price=$102 <- this price will increase with the final screen) : 
   - [Pico With headers](https://www.amazon.com/Raspberry-Pre-Soldered-Microcontroller-Development-Dual-Core/dp/B08X7HN2VG/ref=sr_1_3?dchild=1&keywords=pi+pico+with+headers&qid=1629513222&sr=8-3)
